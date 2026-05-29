@@ -1,16 +1,4 @@
-/* 👑 คาถาปราบสไตล์ตกทอดของ Vite และ Dark Mode ในมือถือ */
-
-/* 1. บังคับให้ Tag หลักทุกตัวบนหน้าจอใช้ตัวหนังสือสีน้ำตาลเข้มตลอดกาล */
-body, h1, h2, h3, p, span, div {
+/* 👑 คาถา 3 บรรทัดสยบทุก Dark Mode */
+* {
   color: #221409 !important;
-}
-
-/* 2. สั่งปิดสไตล์โหมดมืดที่ Mac/Vite แอบแถมมาให้ ขุดรากถอนโคนทิ้ง */
-@media (prefers-color-scheme: dark) {
-  :root {
-    background-color: transparent !important;
-  }
-  body, h1, h2, h3, p, span, div {
-    color: #221409 !important; /* ย้ำอีกรอบเพื่อความชัวร์ */
-  }
 }
